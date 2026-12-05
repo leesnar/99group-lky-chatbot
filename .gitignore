@@ -153,11 +153,17 @@ activemq-data/
 .env
 .envrc
 .venv
+.venv/
 env/
 venv/
 ENV/
 env.bak/
 venv.bak/
+vectorstore_dummy/
+data/raw/
+vectorstore_lky/
+vectorstore/
+eval/results/
 
 # Conda environments
 conda-meta/
@@ -221,3 +227,6 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+data/raw/
+data/raw_sources/
