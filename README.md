@@ -25,7 +25,7 @@ statements. This is an AI simulation, not Lee Kuan Yew himself.
 
 - `src/ingest_lky.py`: document ingestion.
 - `src/rag_lky.py`: retrieval and Gemini generation.
-- `src/test_lky_retrieval.py`: retrieval test.
+- `src/test_retrieval_demo.py`: retrieval test.
 - `ui/app_lky.py`: Streamlit interface.
 - `data/lky_source_manifest.json`: source metadata.
 - `eval/lky_cases.json`: evaluation questions.
@@ -38,4 +38,21 @@ statements. This is an AI simulation, not Lee Kuan Yew himself.
 
    ```bash
    pip install -r requirements.txt
+   ```
+
+3. Copy `.env.example` to `.env` and set your Gemini API key.
+4. Prepare the permitted source documents and update the manifest.
+5. Build the index:
+
+   ```bash
+   python src/ingest_lky.py
+   ```
+
+6. Run the chatbot:
+   ```bash
+   streamlit run ui/app_lky.py
+   ```
+7. Run an evaluation case:
+   ```bash
+   python eval/run_lky_eval.py --case E01
    ```
